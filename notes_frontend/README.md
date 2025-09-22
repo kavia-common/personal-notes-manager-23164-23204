@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ocean Notes – Personal Notes Manager (Next.js)
+
+A modern personal notes manager web app built with Next.js and styled with the Ocean Professional theme (blue primary with amber accents). It features:
+- Top navigation with branding
+- Two-panel layout: notes list (left) and editor/details (right)
+- Create, edit, search, and delete notes
+- Local storage persistence (no backend required)
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies and run the development server:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Next.js App Router
+- TypeScript
+- Tailwind CSS (v4) utilities
+- LocalStorage for persistence
 
-## Learn More
+## Notes
 
-To learn more about Next.js, take a look at the following resources:
+All data is stored locally in your browser (localStorage). Clearing site data will remove notes.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Scripts
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `npm run dev` – Start dev server
+- `npm run build` – Build for production
+- `npm start` – Run production build
+- `npm run lint` – Lint
 
-## Deploy on Vercel
+## Styling
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The Ocean Professional theme is defined in `src/app/globals.css` using CSS variables for colors and simple utility classes.
